@@ -79,7 +79,7 @@ Der Rechner sagt in **Stückzahlen** (nicht Gramm), was man für eine Grillparty
 - Statische Seite (HTML/CSS/JS), Rechnung komplett im Browser. Kein Framework nötig.
 - **Keine Cookies, kein Tracking-Pixel, keine Einbindung externer Dienste.** Damit ist kein Consent-Banner nötig.
 - **Schriften lokal hosten** (woff2 im Repo), nicht von Google Fonts laden (DSGVO, Abmahnrisiko). Der Prototyp lädt sie noch von Google – in der Produktivversion ersetzen.
-- Besucherstatistik höchstens cookielos und EU-gehostet, oder Server-Logs.
+- Besucherstatistik höchstens cookielos und EU-gehostet, oder Server-Logs. Seit 27.11.2026: eigene Zählung ohne Tracking über `https://www.sommer-schreibt.de/api/zaehlen` (Skript `public/assets/js/zaehlung.js`, CSP connect-src erlaubt diese Adresse; Details und Übersicht im Repo `madeyouwin/sommer-schreibt`). Neue Seiten dort in `PROJEKTE.glutmass.seiten` eintragen.
 - Datenschutzerklärung ist Pflicht (Server-Logs bei Vercel, Zähler-Summen bei Upstash; beide mit AV-Vertrag, Vercel DPF-zertifiziert, Upstash mit Standardvertragsklauseln). Keine Vercel Web Analytics / Speed Insights aktivieren, ohne die Datenschutzerklärung anzupassen. Impressum: als rein privates, werbefreies Projekt nach überwiegender Auffassung nicht zwingend; Kontaktmöglichkeit trotzdem angeben. Mit erster Monetarisierung wird Impressum Pflicht.
 - **Keine Affiliate-Links, keine Werbung, kein Bezahlprodukt**, solange kein Gewerbe angemeldet ist. Start als privates Projekt ohne Gewinnerzielungsabsicht.
 - Barrierearm bauen (Kontraste, Tastaturbedienung, Labels), auch wenn Kleinstunternehmen vom BFSG ausgenommen sind.

@@ -39,7 +39,7 @@
 <div class="wrap">
 <main id="inhalt" class="prose">
 <h1>Datenschutz</h1>
-<p class="note">Kurz gesagt: Der Rechner läuft komplett in deinem Browser. Wir setzen keine Cookies, nutzen kein Tracking und binden keine Werbe- oder Analysedienste ein. Es fallen nur die technisch nötigen Server-Logs beim Hoster Vercel an.</p>
+<p class="note">Kurz gesagt: Der Rechner läuft komplett in deinem Browser. Wir setzen keine Cookies, nutzen kein Tracking und binden keine Werbe- oder fremden Analysedienste ein. Besuche zählen wir selbst, nur als anonyme Summen. Dazu kommen die technisch nötigen Server-Logs beim Hoster Vercel.</p>
 
 <h2>1. Verantwortlicher</h2>
 <p>Christopher Stephan<br>Am Klaraschacht 8<br>66299 Friedrichsthal<br>E-Mail: <a href="mailto:kontakt@glutmass.de">kontakt@glutmass.de</a></p>
@@ -68,20 +68,26 @@
 <p>Die beiden Summen (Gramm und Anzahl der Listen) liegen in einer Datenbank der Upstash, Inc. (USA) in der Region Frankfurt am Main. An Upstash werden nur diese Zahlen übermittelt, keine Daten über dich. Mit Upstash besteht ein Vertrag zur Auftragsverarbeitung, der die EU-Standardvertragsklauseln einschließt.</p>
 <p>Damit eine Liste nicht mehrfach gezählt wird, merkt sich dein Browser für die Dauer der Sitzung (sessionStorage) einen Vermerk „bereits gezählt“. Er wird beim Schließen des Tabs gelöscht. Rechtsgrundlage für den Zähler ist Art. 6 Abs. 1 lit. f DSGVO (Interesse an einer anonymen Gesamtstatistik), für den Vermerk § 25 Abs. 2 Nr. 2 TDDDG.</p>
 
-<h2>5. Teilen per WhatsApp</h2>
+<h2>5. Besucherzählung ohne Tracking</h2>
+<p>Um zu sehen, ob glutmass.de genutzt wird, zählen wir Seitenaufrufe selbst. Beim Aufruf einer Seite sendet dein Browser an unseren Zählserver, welche Seite du aufrufst, von welcher Website du kommst (nur die Adresse wie google.de) und eine grobe Geräteart (Handy, Tablet oder Computer, abgeleitet aus der Bildschirmbreite). Daraus entstehen nur Summen pro Tag, etwa „heute 40 Besucher, davon 25 über Google“.</p>
+<p>Damit ein Besucher pro Tag nur einmal zählt, bilden wir aus IP-Adresse, Browserkennung und Datum mit einem geheimen Schlüssel einen nicht umkehrbaren Kennwert. Er wechselt jeden Tag, wird nach spätestens zwei Tagen automatisch gelöscht und mit keinen anderen Daten verknüpft. Dafür setzen wir keine Cookies, speichern nichts auf deinem Gerät und bilden keine Nutzerprofile.</p>
+<p>Der Zählserver läuft unter sommer-schreibt.de, einem weiteren privaten Projekt desselben Verantwortlichen, ebenfalls bei Vercel in Frankfurt am Main. Die Zähler liegen in einer Datenbank der Amazon Web Services EMEA SARL (Luxemburg) in Frankfurt am Main; mit AWS besteht ein Vertrag zur Auftragsverarbeitung, die Amazon-Unternehmensgruppe ist nach dem EU-US Data Privacy Framework zertifiziert. Die anonymen Tages- und Monatssummen bewahren wir bis zu drei Jahre auf.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen Reichweitenmessung). Du kannst jederzeit widersprechen, etwa per E-Mail oder indem du JavaScript blockierst.</p>
+
+<h2>6. Teilen per WhatsApp</h2>
 <p>Der Button „Per WhatsApp teilen“ ist ein einfacher Link. Erst wenn du ihn anklickst, öffnet sich WhatsApp (bzw. die Website wa.me der WhatsApp Ireland Ltd.) mit deiner Einkaufsliste als Text. Was dort mit deinen Daten passiert, regelt die Datenschutzerklärung von WhatsApp. Vorher werden keine Daten an WhatsApp übertragen.</p>
 
-<h2>6. Schriften</h2>
+<h2>7. Schriften</h2>
 <p>Alle Schriften werden zusammen mit der Website von unserem Hoster ausgeliefert. Es werden keine Verbindungen zu Google Fonts oder anderen Schriftanbietern aufgebaut.</p>
 
-<h2>7. Verschlüsselung</h2>
+<h2>8. Verschlüsselung</h2>
 <p>Die Seite wird über eine verschlüsselte HTTPS-Verbindung ausgeliefert.</p>
 
-<h2>8. Deine Rechte</h2>
+<h2>9. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Schreib dazu einfach an <a href="mailto:kontakt@glutmass.de">kontakt@glutmass.de</a>.</p>
 <p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Unabhängigen Datenschutzzentrum Saarland, Fritz-Dobisch-Straße 12, 66111 Saarbrücken.</p>
 
-<p class="muted">Stand: Oktober 2026</p>
+<p class="muted">Stand: November 2026</p>
 </main>
 
 <footer>
@@ -94,5 +100,6 @@
   </nav>
 </footer>
 </div>
+<script src="/assets/js/zaehlung.js" defer></script>
 </body>
 </html>
